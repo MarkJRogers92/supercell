@@ -15,7 +15,8 @@ For the best scene first, pick **Straight to the money shot** on the title scree
 - A computer with a keyboard and mouse, and a recent version of Chrome. There are no touch controls.
 - A good graphics chip. On a slower computer, use
   [the lighter version](https://markjrogers92.github.io/supercell/?quality=medium).
-- Some patience the first time: it can take up to a minute to load. After that it is much quicker.
+- A little patience the first time: the menu shows at once, and the game is ready in roughly 20 to 30
+  seconds. After that it is quicker.
 
 ## Controls
 
@@ -24,6 +25,7 @@ For the best scene first, pick **Straight to the money shot** on the title scree
 | W A S D, Space | Drive, handbrake |
 | F or right mouse | Raise the camera. Click for a photo, hold to film, wheel to zoom |
 | C | Outside or behind the wheel |
+| Q (hold) | Look behind you, or back at the tornado that is after you |
 | E | Dale's shop, or hold to help someone |
 | G | Set down a probe |
 | V | Fly the drone, and call it home. Space goes up, Shift goes down |
