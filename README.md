@@ -23,8 +23,10 @@ For the best scene first, pick **Straight to the money shot** on the title scree
 | Key | Does |
 |---|---|
 | W A S D, Space | Drive, handbrake |
-| F or right mouse | Raise the camera. Click for a photo, hold to film, wheel to zoom |
+| F or right mouse | Raise the camera. Click for a photo, hold for at least one second to film, wheel to zoom |
 | C | Outside or behind the wheel |
+| Tab (hold) | Expand Doppler radar after buying it at Dale’s for $1,100 |
+| B | Switch Doppler between rain and wind velocity. Green moves toward you, red moves away |
 | Q (hold) | Look behind you, or back at the tornado that is after you |
 | E | Dale's shop, or hold to help someone |
 | G | Set down a probe |
