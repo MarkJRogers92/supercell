@@ -8,6 +8,13 @@ You are a storm photographer in Mercy County. Drive toward the storm, film torna
 footage, buy better gear, and pull people out when it goes wrong. The closer you get, the more
 it pays, and the more likely you are to lose everything.
 
+Chases now run between five towns across a 16.4 km square. Press **M** to find the
+storm route, rescue calls and seven service stops. A day lasts 25 to 35 minutes.
+Press **T** while parked to speed up the storm clock. Driving returns it to normal.
+
+The weather radio, dispatchers, spotters, residents, Dale and the evening news use
+AI-generated voices. You can switch them off in the pause menu.
+
 For the best scene first, pick **Straight to the money shot** on the title screen.
 
 ## What you need
@@ -25,10 +32,13 @@ For the best scene first, pick **Straight to the money shot** on the title scree
 | W A S D, Space | Drive, handbrake |
 | F or right mouse | Raise the camera. Click for a photo, hold for at least one second to film, wheel to zoom |
 | C | Outside or behind the wheel |
-| Tab (hold) | Expand Doppler radar after buying it at Dale’s for $1,100 |
+| Tab (hold) | Expand Doppler radar after buying it at a service stop for $1,100 |
 | B | Switch Doppler between rain and wind velocity. Green moves toward you, red moves away |
 | Q (hold) | Look behind you, or back at the tornado that is after you |
-| E | Dale's shop, or hold to help someone |
+| M | Open or close the county map. Use the left and right arrows to select a stop |
+| T | Toggle 3× time while parked and clear of danger |
+| E | Visit a service stop to sell footage, repair or drop off passengers. Hold near someone to help them |
+| Esc | Close the map or pause the game and change the radio voice setting |
 | G | Set down a probe |
 | V | Fly the drone, and call it home. Space goes up, Shift goes down |
 | X | Anchor the Interceptor, once stopped |
