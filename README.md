@@ -17,6 +17,10 @@ Chases run between five towns across a 16.4 km square. The county map shows warn
 storm tracks, rescue calls and seven service stops. A day lasts 25 to 35 minutes.
 Press **T** while parked to speed up the storm clock. Driving returns it to normal.
 
+Park and press **N** for a 4 km Doppler scan. Use **B** to spot rotation,
+then pick a storm on the map and press **J** for an intercept route. Press **J**
+again for an escape route. The GPS accounts for reported closures and flooding.
+
 The weather radio, dispatchers, spotters, residents, Dale and the evening news use
 AI-generated voices. You can switch them off in the pause menu.
 
@@ -36,8 +40,13 @@ For the cinematic opening, pick **Straight to the money shot** on the title scre
 |---|---|
 | W A S D, Space | Drive, handbrake |
 | F or right mouse | Raise the camera. Click for a photo, hold for at least one second to film, wheel to zoom |
+| H | Toggle thirds guides while looking through the camera |
 | C | Outside or behind the wheel |
-| Tab (hold) | Expand Doppler radar after buying it at a service stop for $1,100 |
+| K | Start or stop a silent 720p dashcam recording. It saves locally after 60 seconds or when you leave the cab |
+| I | Cycle through 45-second wind and estimated pressure graphs for the truck, probe and drone, then hide them |
+| J | Cycle through intercept, escape and GPS off |
+| N | Deploy or stow the mobile Doppler while parked. Driving stows it automatically |
+| Tab (hold) | Enlarge the radar while deployed. Buy the $1,100 upgrade to use radar on the move |
 | B | Switch Doppler between rain and wind velocity. Green moves toward you, red moves away |
 | Q (hold) | Look behind you, or back at the tornado that is after you |
 | M | Open or close the county map. Up and down track storms. Left and right select service stops |
