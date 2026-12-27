@@ -8,7 +8,25 @@ You are a storm photographer in Mercy County. Drive toward the storm, film torna
 footage, buy better gear, and pull people out when it goes wrong. The closer you get, the more
 it pays, and the more likely you are to lose everything.
 
-## New in Phase 6
+## New in Phase 7
+
+Choose **New game** to start on Day 1 with a pickup, $150 and a probe.
+Already chasing? Press **Esc**, choose **Quit to title**, then **New game** and
+**Start Day 1**. **Restore** swaps your current and previous games, including your
+album. There is room for one backup. Starting another game replaces the older
+backup after a warning. Progress is stored in this browser.
+
+Look for lightning branching across the cloud base. Catch it in the frame for
+a lightning bonus. Rain curtains break up in the wind and shafts of sunlight
+move across the fields. Listen for birds falling quiet, trees creaking, town
+sirens and spotters checking in with dispatch.
+
+Both vehicles have smoother steering at speed, a five-speed automatic and
+a short pause before reversing when you brake to a stop. Press **C** for the
+working instrument panel. Watch the gear indicator, fuel and warning lights.
+Wet dirt roads leave mud on the bodywork. A fuel stop washes the truck.
+
+## Forecasts and recovery
 
 Open the **Forecast desk** to check the outlook. From day two, choose between two
 setups. Storms can produce a series of tornadoes, a long-track wedge, a downburst
@@ -26,7 +44,7 @@ If you run dry, press **Esc** and choose **Call for fuel**.
 
 ## Getting started
 
-Choose **Start chasing** for a first day with one main tornado at a time.
+Choose **New game** for a first day with one main tornado at a time.
 Choose **Chase an outbreak** for a high-risk sunset with up to four storm cells.
 Press **M** and use the up and down arrows to track a storm. Press **P** to report
 a nearby tornado. An early report can warn a town before the storm hits. Watch for
