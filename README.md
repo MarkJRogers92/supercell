@@ -8,6 +8,7 @@ You are a storm photographer in Mercy County. Drive toward the storm, film torna
 footage, buy better gear, and pull people out when it goes wrong. The closer you get, the more
 it pays, and the more likely you are to lose everything.
 
+Choose **Start chasing** for a first day with one main tornado at a time.
 Choose **Chase an outbreak** for a high-risk sunset with up to four storm cells.
 Press **M** and use the up and down arrows to track a storm. Press **P** to report
 a nearby tornado. An early report can warn a town before the storm hits. Watch for
@@ -20,6 +21,13 @@ Press **T** while parked to speed up the storm clock. Driving returns it to norm
 Park and press **N** for a 4 km Doppler scan. Use **B** to spot rotation,
 then pick a storm on the map and press **J** for an intercept route. Press **J**
 again for an escape route. The GPS accounts for reported closures and flooding.
+
+Need fuel or repairs? Press **M**, then **D** to route to Dale’s, or click a service stop
+on the map. Press **M** to get back to driving. **J** clears the destination.
+
+Press **Y** to pause and replay the last 30 seconds from four camera angles.
+At night, choose **Review chase** to follow your route alongside tornado tracks,
+damage and rescues. The evening news can show highlights from footage you sold.
 
 The weather radio, dispatchers, spotters, residents, Dale and the evening news use
 AI-generated voices. You can switch them off in the pause menu.
@@ -48,13 +56,16 @@ For the cinematic opening, pick **Straight to the money shot** on the title scre
 | N | Deploy or stow the mobile Doppler while parked. Driving stows it automatically |
 | Tab (hold) | Enlarge the radar while deployed. Buy the $1,100 upgrade to use radar on the move |
 | B | Switch Doppler between rain and wind velocity. Green moves toward you, red moves away |
+| Z | Loop up to five minutes of radar history or return to live radar. The truck and road hazards stay live |
+| [ and ] | Step back or forward ten seconds in radar history with the map closed |
+| Y | Open or close instant replay. Choose Recorded, Free, Drone or Roadside and adjust playback speed |
 | Q (hold) | Look behind you, or back at the tornado that is after you |
-| M | Open or close the county map. Up and down track storms. Left and right select service stops |
+| M | Open or close the county map. Up and down track storms. Left and right select service stops. D routes to Dale’s |
 | P | Report a confirmed tornado within 6 km. Dispatch gives the tracked storm priority |
 | T | Toggle 3× time while parked and clear of danger |
 | E | Visit a service stop to sell footage, repair or drop off passengers. Hold near someone to help them |
-| Esc | Close the map or pause the game and change the radio voice setting |
-| G | Set down a probe |
+| Esc | Close the map or replay, or pause to change voices and Expert radar settings |
+| G | Set down a probe. Complete two observations at least 600 m apart for a $600 bonus |
 | V | Fly the drone, and call it home. Space goes up, Shift goes down |
 | X | Anchor the Interceptor, once stopped |
 | L, R, U | Lights, right the truck, upload footage (needs the uplink) |
