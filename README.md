@@ -8,14 +8,19 @@ You are a storm photographer in Mercy County. Drive toward the storm, film torna
 footage, buy better gear, and pull people out when it goes wrong. The closer you get, the more
 it pays, and the more likely you are to lose everything.
 
-Chases now run between five towns across a 16.4 km square. Press **M** to find the
-storm route, rescue calls and seven service stops. A day lasts 25 to 35 minutes.
+Choose **Chase an outbreak** for a high-risk sunset with up to four storm cells.
+Press **M** and use the up and down arrows to track a storm. Press **P** to report
+a nearby tornado. An early report can warn a town before the storm hits. Watch for
+evacuation traffic, downed power lines and police roadblocks as crews respond.
+
+Chases run between five towns across a 16.4 km square. The county map shows warnings,
+storm tracks, rescue calls and seven service stops. A day lasts 25 to 35 minutes.
 Press **T** while parked to speed up the storm clock. Driving returns it to normal.
 
 The weather radio, dispatchers, spotters, residents, Dale and the evening news use
 AI-generated voices. You can switch them off in the pause menu.
 
-For the best scene first, pick **Straight to the money shot** on the title screen.
+For the cinematic opening, pick **Straight to the money shot** on the title screen.
 
 ## What you need
 
@@ -35,7 +40,8 @@ For the best scene first, pick **Straight to the money shot** on the title scree
 | Tab (hold) | Expand Doppler radar after buying it at a service stop for $1,100 |
 | B | Switch Doppler between rain and wind velocity. Green moves toward you, red moves away |
 | Q (hold) | Look behind you, or back at the tornado that is after you |
-| M | Open or close the county map. Use the left and right arrows to select a stop |
+| M | Open or close the county map. Up and down track storms. Left and right select service stops |
+| P | Report a confirmed tornado within 6 km. Dispatch gives the tracked storm priority |
 | T | Toggle 3× time while parked and clear of danger |
 | E | Visit a service stop to sell footage, repair or drop off passengers. Hold near someone to help them |
 | Esc | Close the map or pause the game and change the radio voice setting |
