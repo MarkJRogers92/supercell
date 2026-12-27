@@ -8,7 +8,34 @@ You are a storm photographer in Mercy County. Drive toward the storm, film torna
 footage, buy better gear, and pull people out when it goes wrong. The closer you get, the more
 it pays, and the more likely you are to lose everything.
 
-## New in Phase 9
+## New in Phase 10
+
+**Play it on a phone or with a controller.** Open a challenge link on your phone, turn it sideways
+and chase the same storm as your friend. The screen shows the buttons you have, whichever way you play.
+
+| On a phone | Does |
+|---|---|
+| Left thumb | Slide to steer |
+| Gas, Brake | Drive. Brake again once stopped to reverse |
+| Camera | Drag to aim, pinch to zoom, tap **Track** to follow the funnel |
+| Shutter | Tap for a photo, hold to film |
+| Look back (hold) | See what is behind you |
+| Yellow prompts | Tap to do what they say. Hold for a rescue |
+| More | Cab view, replay, press desk, probes, drone, radar and the rest |
+
+| On a controller | Does |
+|---|---|
+| Left stick, right trigger, left trigger | Steer, gas, brake and reverse |
+| X, Y | Camera, cab view |
+| A | Do what the prompt says. Hold for a rescue |
+| Left bumper (hold) | Look back |
+| In the camera | Right trigger shoots, left trigger tracks, bumpers zoom |
+| View, Menu | County map, pause |
+| D-pad | Drone, probe, replay and More |
+
+On an iPhone, choose **Share**, then **Add to Home Screen**, to play without the browser’s bars.
+
+## Daily chase
 
 Choose **Daily chase** for a 90-second run with a loaner truck. Everyone gets the
 same storm track and lightning schedule each UTC day. Your career save stays separate.
@@ -23,7 +50,7 @@ same storm track and lightning schedule each UTC day. Your career save stays sep
 
 Save your best photo, try again or choose **Copy challenge link** to send a friend
 the same storm and a score to beat. Try [the 3,010-point challenge](https://markjrogers92.github.io/supercell/?challenge=2026-12-27&target=3010)
-by selecting **Shared chase** on the title screen.
+by selecting **Beat 3,010** on the title screen.
 
 Press **Y** in a chase to watch the replay. Pick **Director** for a moving shot,
 scrub to your favorite moment and choose **Set start** and **Set end**. Pick a speed
@@ -115,9 +142,11 @@ For the cinematic opening, pick **Straight to the money shot** on the title scre
 
 ## What you need
 
-- A computer with a keyboard and mouse, and a recent version of Chrome. There are no touch controls.
+- A recent version of Chrome or Safari, on a computer or a recent phone or tablet. Use a keyboard and mouse,
+  a controller or your thumbs. Phone support is new, and older phones may struggle.
 - A good graphics chip. On a slower computer, use
   [the lighter version](https://markjrogers92.github.io/supercell/?quality=medium).
+- About 20 MB of data the first time, so use Wi-Fi on a phone if you can.
 - A little patience the first time: the menu shows at once, and the game is ready in roughly 20 to 30
   seconds. After that it is quicker.
 
