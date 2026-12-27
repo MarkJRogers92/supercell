@@ -8,7 +8,28 @@ You are a storm photographer in Mercy County. Drive toward the storm, film torna
 footage, buy better gear, and pull people out when it goes wrong. The closer you get, the more
 it pays, and the more likely you are to lose everything.
 
-## New in Phase 7
+## New in Phase 8
+
+Press **Enter** to open the **Press desk**. Five crews compete for a **$350 first-to-air bonus**.
+Send a qualifying preview before a rival finishes filing, or sell the footage first.
+You keep the original after transmitting a preview. Even if another team wins, you can
+still sell the shot.
+
+Sign one exclusive per day with the Mercy Ledger, KMRC 9 News or the National Desk.
+Sell the requested coverage to earn the fee. Each outlet offers harder, higher-paying
+jobs after two and five completed exclusives. Add a photo credit and print the latest
+front page from the desk or the evening broadcast.
+
+Buy a **$650 roadside camera** at any service stop, park on a road and press **Shift + G**.
+It tracks a nearby tornado and sends one automatic photo to your roll per day.
+Press the same keys to pack it up nearby or move it to another road. Look for **CAM** on
+the county map. Crews filming on the shoulder are marked **LIVE**.
+
+Roofs peel back in gusts. Torn metal, rafters and insulation ride the wind.
+Watch for arcing transformers and large pieces blocking the road. Rain sweeps across
+the pavement, lightning lights up the cloud layers, and the roar deepens as the funnel closes in.
+
+## Starting a career
 
 Choose **New game** to start on Day 1 with a pickup, $150 and a probe.
 Already chasing? Press **Esc**, choose **Quit to title**, then **New game** and
@@ -103,6 +124,8 @@ For the cinematic opening, pick **Straight to the money shot** on the title scre
 | T | Toggle 3× time while parked and clear of danger |
 | E | Visit a service stop to sell footage, refuel, repair or drop off passengers. Hold near someone to help them |
 | Esc | Close the map or replay, or pause to review the forecast or change mirrors, voices and Expert radar settings |
+| Enter | Open the press desk, sign an exclusive or send a preview |
+| Shift + G | Deploy, move or pack the roadside camera while parked |
 | G | Set down a probe. Complete two observations at least 600 m apart for a $600 bonus |
 | V | Fly the drone, and call it home. Space goes up, Shift goes down |
 | X | Anchor the Interceptor, once stopped |
