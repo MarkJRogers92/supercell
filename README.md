@@ -8,6 +8,24 @@ You are a storm photographer in Mercy County. Drive toward the storm, film torna
 footage, buy better gear, and pull people out when it goes wrong. The closer you get, the more
 it pays, and the more likely you are to lose everything.
 
+## New in Phase 6
+
+Open the **Forecast desk** to check the outlook. From day two, choose between two
+setups. Storms can produce a series of tornadoes, a long-track wedge, a downburst
+or hail without a touchdown. Watch how the funnel changes as it crosses fields and roads.
+
+Press **M** to compare up to three intercepts by travel time, visibility, risk and
+forecast confidence. Press **1**, **2** or **3** to route to the matching overlook.
+
+Damage carries into later days. Check the map for old tornado tracks, closed crossings
+and survey jobs. Get within 170 metres of a survey site, press **F**, center the
+damage and click to earn $350. Each site pays once.
+
+Watch your fuel gauge and check for flat tires. Service stops sell fuel and repairs.
+If you run dry, press **Esc** and choose **Call for fuel**.
+
+## Getting started
+
 Choose **Start chasing** for a first day with one main tornado at a time.
 Choose **Chase an outbreak** for a high-risk sunset with up to four storm cells.
 Press **M** and use the up and down arrows to track a storm. Press **P** to report
@@ -50,6 +68,7 @@ For the cinematic opening, pick **Straight to the money shot** on the title scre
 | F or right mouse | Raise the camera. Click for a photo, hold for at least one second to film, wheel to zoom |
 | H | Toggle thirds guides while looking through the camera |
 | C | Outside or behind the wheel |
+| O | Toggle the windshield defroster |
 | K | Start or stop a silent 720p dashcam recording. It saves locally after 60 seconds or when you leave the cab |
 | I | Cycle through 45-second wind and estimated pressure graphs for the truck, probe and drone, then hide them |
 | J | Cycle through intercept, escape and GPS off |
@@ -61,10 +80,11 @@ For the cinematic opening, pick **Straight to the money shot** on the title scre
 | Y | Open or close instant replay. Choose Recorded, Free, Drone or Roadside and adjust playback speed |
 | Q (hold) | Look behind you, or back at the tornado that is after you |
 | M | Open or close the county map. Up and down track storms. Left and right select service stops. D routes to Dale’s |
+| 1, 2, 3 with the map open | Route to a suggested intercept |
 | P | Report a confirmed tornado within 6 km. Dispatch gives the tracked storm priority |
 | T | Toggle 3× time while parked and clear of danger |
-| E | Visit a service stop to sell footage, repair or drop off passengers. Hold near someone to help them |
-| Esc | Close the map or replay, or pause to change voices and Expert radar settings |
+| E | Visit a service stop to sell footage, refuel, repair or drop off passengers. Hold near someone to help them |
+| Esc | Close the map or replay, or pause to review the forecast or change mirrors, voices and Expert radar settings |
 | G | Set down a probe. Complete two observations at least 600 m apart for a $600 bonus |
 | V | Fly the drone, and call it home. Space goes up, Shift goes down |
 | X | Anchor the Interceptor, once stopped |
