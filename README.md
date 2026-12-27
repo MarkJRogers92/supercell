@@ -8,7 +8,29 @@ You are a storm photographer in Mercy County. Drive toward the storm, film torna
 footage, buy better gear, and pull people out when it goes wrong. The closer you get, the more
 it pays, and the more likely you are to lose everything.
 
-## New in Phase 8
+## New in Phase 9
+
+Choose **Daily chase** for a 90-second run with a loaner truck. Everyone gets the
+same storm track and lightning schedule each UTC day. Your career save stays separate.
+
+1. Press **F**, hold **Shift** to track the funnel and click to take your first photo.
+   During the lightning countdown, hold the mouse button to catch the strike.
+   Get both the bolt and funnel in the shot for **500 bonus points**.
+2. Lower the camera with **F**. Drive at least 160 m and take another photo
+   within 520 m of the tornado wall.
+3. Turn away, drive at least 200 m and get 400 m clear of the wall.
+   Every full second left earns another 10 points.
+
+Save your best photo, try again or choose **Copy challenge link** to send a friend
+the same storm and a score to beat. Try [the 3,010-point challenge](https://markjrogers92.github.io/supercell/?challenge=2026-12-27&target=3010)
+by selecting **Shared chase** on the title screen.
+
+Press **Y** in a chase to watch the replay. Pick **Director** for a moving shot,
+scrub to your favorite moment and choose **Set start** and **Set end**. Pick a speed
+and choose **Save clip** in a supported browser. Keep the tab in front while it records.
+The clip includes recreated truck and weather sounds. Dialogue stays out of the recording.
+
+## Press desk and rival crews
 
 Press **Enter** to open the **Press desk**. Five crews compete for a **$350 first-to-air bonus**.
 Send a qualifying preview before a rival finishes filing, or sell the footage first.
@@ -82,7 +104,7 @@ again for an escape route. The GPS accounts for reported closures and flooding.
 Need fuel or repairs? Press **M**, then **D** to route to Dale’s, or click a service stop
 on the map. Press **M** to get back to driving. **J** clears the destination.
 
-Press **Y** to pause and replay the last 30 seconds from four camera angles.
+Press **Y** to pause and replay the last 30 seconds from five camera angles.
 At night, choose **Review chase** to follow your route alongside tornado tracks,
 damage and rescues. The evening news can show highlights from footage you sold.
 
@@ -104,8 +126,9 @@ For the cinematic opening, pick **Straight to the money shot** on the title scre
 | Key | Does |
 |---|---|
 | W A S D, Space | Drive, handbrake |
-| F or right mouse | Raise the camera. Click for a photo, hold for at least one second to film, wheel to zoom |
-| H | Toggle thirds guides while looking through the camera |
+| F or right mouse | Raise the camera. Click for a photo, hold for at least one second to film in career, wheel to zoom |
+| Shift (hold in camera) | Track the nearest visible tornado |
+| H | Toggle thirds guides in the viewfinder or hide and show replay controls |
 | C | Outside or behind the wheel |
 | O | Toggle the windshield defroster |
 | K | Start or stop a silent 720p dashcam recording. It saves locally after 60 seconds or when you leave the cab |
@@ -116,7 +139,7 @@ For the cinematic opening, pick **Straight to the money shot** on the title scre
 | B | Switch Doppler between rain and wind velocity. Green moves toward you, red moves away |
 | Z | Loop up to five minutes of radar history or return to live radar. The truck and road hazards stay live |
 | [ and ] | Step back or forward ten seconds in radar history with the map closed |
-| Y | Open or close instant replay. Choose Recorded, Free, Drone or Roadside and adjust playback speed |
+| Y | Open or close instant replay. Choose Recorded, Director, Free, Drone or Roadside and adjust playback speed |
 | Q (hold) | Look behind you, or back at the tornado that is after you |
 | M | Open or close the county map. Up and down track storms. Left and right select service stops. D routes to Dale’s |
 | 1, 2, 3 with the map open | Route to a suggested intercept |
