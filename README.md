@@ -8,7 +8,13 @@ You are a storm photographer in Mercy County. Drive toward the storm, film torna
 footage, buy better gear, and pull people out when it goes wrong. The closer you get, the more
 it pays, and the more likely you are to lose everything.
 
-## New in Phase 10
+## New in Phase 11
+
+**A better-looking storm.** Tornadoes are smooth and streaked, the storm cloud no longer has a straight line across it, gravel
+roads have stones and wheel tracks, and the trucks have proper taillights, road dust and a shadow under them. Nights are darker
+and less green. High quality now also starts properly on computers with tighter graphics limits.
+
+## Phones and controllers
 
 **Play it on a phone or with a controller.** Open a challenge link on your phone, turn it sideways
 and chase the same storm as your friend. The screen shows the buttons you have, whichever way you play.
