@@ -8,11 +8,15 @@ You are a storm photographer in Mercy County. Drive toward the storm, film torna
 footage, buy better gear, and pull people out when it goes wrong. The closer you get, the more
 it pays, and the more likely you are to lose everything.
 
-## New in Phase 12
+## New in Phase 13
 
-**Real towns.** All five towns now have paved streets with sidewalks, crossings and parked cars. The four outer towns have homes and
-street trees, and Mercy's old shops have painted signs on their end walls. When a tornado takes a shop, the shelves go with it. Rain
-curtains lean and fray in the wind, and the first visit downloads a little less.
+The storm keeps moving while you read the map, and the game skips drawing the hidden 3D view.
+Ashford and the county roads now take less work to draw. The 3D models download in a smaller
+package with their original detail intact.
+
+The camera now shows you how to take your first photo before you drive. If you return to a
+wrecked truck, you can call for a tow. On a phone, turning the screen upright pauses the chase
+until you're back in landscape.
 
 ## Phones and controllers
 
