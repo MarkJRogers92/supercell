@@ -8,11 +8,11 @@ You are a storm photographer in Mercy County. Drive toward the storm, film torna
 footage, buy better gear, and pull people out when it goes wrong. The closer you get, the more
 it pays, and the more likely you are to lose everything.
 
-## New in Phase 11
+## New in Phase 12
 
-**A better-looking storm.** Tornadoes are smooth and streaked, the storm cloud no longer has a straight line across it, gravel
-roads have stones and wheel tracks, and the trucks have proper taillights, road dust and a shadow under them. Nights are darker
-and less green. High quality now also starts properly on computers with tighter graphics limits.
+**Real towns.** All five towns now have paved streets with sidewalks, crossings and parked cars. The four outer towns have homes and
+street trees, and Mercy's old shops have painted signs on their end walls. When a tornado takes a shop, the shelves go with it. Rain
+curtains lean and fray in the wind, and the first visit downloads a little less.
 
 ## Phones and controllers
 
